@@ -52,12 +52,16 @@ Make sure you have:
    ```bash
    git clone https://github.com/Tamm2004/TodoApp.git
 2. **Navigate the project directory**
+   ```bash
    cd TodoApp
-3. **Install dependencies**
+4. **Install dependencies**
+   ```bash
    npm install
-4. **Start the development server**
+6. **Start the development server**
+   ```bash
    npm run dev
-5. **Open in browser**
+8. **Open in browser**
+   ```bash
    http://localhost:3000
 
 
